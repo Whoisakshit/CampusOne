@@ -1,0 +1,5 @@
+package com.metamorph_x.uams.model.enums;
+
+public enum ExamType {
+    QUIZ, MIDTERM, MIDTERM_IMPROVEMENT, FINAL, ASSIGNMENT, PRESENTATION, PROJECT_SHOW, LAB_REPORT, LAB_EVALUATION, ATTENDANCE
+}
